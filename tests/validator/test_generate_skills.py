@@ -168,7 +168,8 @@ def test_skill_has_none_of_the_retired_claims(payload: dict, render) -> None:
     ):
         assert not re.search(pattern, text, re.IGNORECASE), f"found {pattern!r}"
     assert "A tag is a claim, not a measurement." in text
-    assert "https://saica.ai/tool-coverage/" in text
+    assert "see the leaderboard at https://saica.ai/." in text
+    assert "tool-coverage" not in text
 
 
 def test_heuristics_do_not_name_a_tool_that_failed_on_that_mode() -> None:

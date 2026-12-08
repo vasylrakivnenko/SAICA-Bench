@@ -15,8 +15,8 @@ Two tools are exposed:
 What the ranking is: an editorial weight per failure mode times the
 tool's popularity (stars and maintenance status). A tag is what a tool
 says it addresses. The one measured input: a tool is never offered for a
-mode on which SAICA-Bench measured it below the floor. Measured picks are
-on https://saica.ai/tool-coverage/.
+mode on which SAICA-Bench measured it below the floor. Measured results
+are on the leaderboard at https://saica.ai/.
 
 This module is a thin transport wrapper: the logic lives in
 ``pipeline.mcp.lookup`` and ``pipeline.mcp.recommender`` and is tested
@@ -82,8 +82,8 @@ def saica_recommend(
     (``data/failure_mode_priorities.yml``) by the tool's **popularity**
     (log of GitHub stars plus an adjustment for maintenance status). It is
     not a benchmark result. A tool is never listed for a failure mode on
-    which SAICA-Bench measured it below the floor; for measured picks see
-    https://saica.ai/tool-coverage/.
+    which SAICA-Bench measured it below the floor; for measured results see
+    the leaderboard at https://saica.ai/.
 
     Pass ``level`` for one of three tiers:
 

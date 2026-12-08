@@ -378,7 +378,8 @@ def test_render_markdown_anchors(payload: dict) -> None:
     assert "## Method" in md
     assert "data/tools/" in md
     assert "likelihood × impact" in md
-    assert "https://saica.ai/tool-coverage/" in md
+    assert "see the leaderboard at https://saica.ai/." in md
+    assert "tool-coverage" not in md
 
 
 def test_identical_per_agent_blocks_are_said_once(payload: dict) -> None:

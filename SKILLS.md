@@ -12,7 +12,7 @@ service to call. Treat the failure-mode IDs (snake_case) as the canonical vocabu
 
 ## Tool stacks from the catalogue — three sizes
 
-Built from the catalogue's tags (what each tool says it addresses), an editorial weight per failure mode and each tool's popularity (GitHub stars). A tag is a claim, not a measurement. Where SAICA-Bench measured a tool the J is shown, and a tool is never listed for a mode where it measured below J 25%. For picks built from measured results only, see https://saica.ai/tool-coverage/.
+Built from the catalogue's tags (what each tool says it addresses), an editorial weight per failure mode and each tool's popularity (GitHub stars). A tag is a claim, not a measurement. Where SAICA-Bench measured a tool the J is shown, and a tool is never listed for a mode where it measured below J 25%. For measured results only, see the leaderboard at https://saica.ai/.
 
 - **`minimum`** — one tool.
 - **`optimal`** — three tools.

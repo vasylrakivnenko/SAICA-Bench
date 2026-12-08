@@ -10,7 +10,7 @@ The one place measurements enter: a tool is never offered for a failure
 mode on which SAICA-Bench measured it below the site's floor, and an
 archived tool is offered for nothing
 (:func:`pipeline.maturity.evidence.measured_view`, applied to every tool
-the selection sees). Measured picks are on https://saica.ai/tool-coverage/.
+the selection sees). Measured results are on https://saica.ai/.
 
 Two modes:
 

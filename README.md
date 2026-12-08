@@ -207,8 +207,8 @@ The same lists are served to an agent over MCP:
 .venv/bin/python -m pipeline.mcp.server   # then call saica_recommend from your agent
 ```
 
-For picks based on measured results, use
-[saica.ai/tool-coverage](https://saica.ai/tool-coverage/).
+For measured results, see the leaderboard at
+[saica.ai](https://saica.ai/).
 
 ## What's in the catalog
 

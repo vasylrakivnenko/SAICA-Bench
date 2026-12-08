@@ -35,7 +35,9 @@ from pipeline.models import FAILURE_MODE_IDS
 REPO_ROOT = Path(__file__).resolve().parents[1]
 MANIFEST_PATH = REPO_ROOT / "data" / "MANIFEST.json"
 
-KIT_BUILDER_URL = "https://saica.ai/tool-coverage/"
+# The leaderboard, which holds the measured results. The kit builder page
+# (/tool-coverage/) was hidden on 2026-12-04 and now redirects here.
+MEASURED_RESULTS_URL = "https://saica.ai/"
 BACKEND_REQUEST = "research/fixes_20261121/requests/to_backend.md (kg_gate request 1)"
 
 STATUSES = ("stable", "experimental", "at_risk", "deprecated", "abandoned")

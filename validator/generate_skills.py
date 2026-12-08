@@ -52,7 +52,7 @@ from pipeline.mcp.recommender import (
 )
 from pipeline.shared.priorities import all_priorities
 from validator._recommend import (
-    KIT_BUILDER_URL,
+    MEASURED_RESULTS_URL,
     annotate,
     assert_floor,
     catalogue_tools,
@@ -456,8 +456,8 @@ def _render_tiers_section(tiers: dict[str, Any], floor: float = 0.25) -> list[st
         "an editorial weight per failure mode and each tool's popularity "
         "(GitHub stars). A tag is a claim, not a measurement. Where "
         "SAICA-Bench measured a tool the J is shown, and a tool is never "
-        f"listed for a mode where it measured below J {floor:.0%}. For picks "
-        f"built from measured results only, see {KIT_BUILDER_URL}."
+        f"listed for a mode where it measured below J {floor:.0%}. For measured "
+        f"results only, see the leaderboard at {MEASURED_RESULTS_URL}."
     )
     out.append("")
     out.append("- **`minimum`** — one tool.")

@@ -11,7 +11,7 @@ What the skill contains:
   left after the measured floor. A tag is what a tool says it addresses;
   it is not a measurement. Where SAICA-Bench measured a tool, the skill
   shows the result, and a tool is never listed for a failure mode on which
-  it measured below the floor. Measured picks: <https://saica.ai/tool-coverage/>.
+  it measured below the floor. Measured results: <https://saica.ai/>.
 - **A section per failure mode** (`fabrication`, `scope_creep`,
   `security_vulnerability` and eight more): what it is, signals to look
   for, a documented case where the catalog has one, catalog tools tagged

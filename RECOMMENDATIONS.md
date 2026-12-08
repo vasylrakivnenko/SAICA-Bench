@@ -4,7 +4,7 @@
 > documentation says it addresses. A tag is a claim, not a measurement.
 > Where SAICA-Bench measured a tool on a failure mode, the J is shown,
 > and a tool is never listed for a mode where it measured below J 25%.
-> For picks built from measured results only, use https://saica.ai/tool-coverage/.
+> For measured results only, see the leaderboard at https://saica.ai/.
 
 Pre-computed. Regenerate with `python -m validator.generate_recommendations`.
 Generated from KG version 2026.11 (manifest of 2026-11-22); benchmark results of 2026-12-07.

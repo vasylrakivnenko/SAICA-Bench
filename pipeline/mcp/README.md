@@ -21,7 +21,7 @@ subprocess of your agent; nothing is hosted.
   archived tool is never returned. After that rule a mode can be left with
   no tool; `full` then lists it under `uncovered_failure_modes` and
   `coverage_complete` is `false`.
-- For picks based on measurements, use <https://saica.ai/tool-coverage/>.
+- For measured results, see the leaderboard at <https://saica.ai/>.
 
 `saica_lookup` accepts only ids of catalog tools (lower-case letters,
 digits, hyphens). Anything else is an error.

@@ -46,7 +46,7 @@ from pipeline.mcp.recommender import (
 from pipeline.models import FAILURE_MODE_IDS
 from pipeline.shared.priorities import all_priorities
 from validator._recommend import (
-    KIT_BUILDER_URL,
+    MEASURED_RESULTS_URL,
     annotate,
     assert_floor,
     catalogue_tools,
@@ -456,7 +456,7 @@ def render_markdown(payload: dict[str, Any]) -> str:
     out.append(
         f"> and a tool is never listed for a mode where it measured below J {bench['floor']:.0%}."
     )
-    out.append(f"> For picks built from measured results only, use {KIT_BUILDER_URL}.")
+    out.append(f"> For measured results only, see the leaderboard at {MEASURED_RESULTS_URL}.")
     out.append("")
     out.append(
         "Pre-computed. Regenerate with "
